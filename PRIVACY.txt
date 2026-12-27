@@ -1,0 +1,47 @@
+RECLAIM PRIVACY POLICY
+
+Last updated: 28 December 2026
+Publisher: Lê Nguyên Phương
+Contact: phuong.dev8@outlook.com
+
+SUMMARY
+Reclaim works on your PC. It has no account, no ads, no analytics and no crash reporting. It does not send your files, your list of apps or your results to the publisher or to anyone else.
+
+WHAT RECLAIM READS, AND WHY
+To show what takes up space, what starts with your PC and what an uninstalled app left behind, Reclaim reads:
+- installed apps, startup items, services and scheduled tasks;
+- names, sizes and dates of files in the places it checks or that you choose;
+- the content of files you ask it to compare for duplicates;
+- hardware and Windows health, such as drives, battery, network adapters, security status and system error events.
+This information is used only to show you results and to make the changes you confirm.
+
+WHAT RECLAIM KEEPS ON YOUR PC
+- your settings;
+- a journal of the changes you made, and backups used to undo them;
+- if you turn on Advanced features, the results of past checks and, when you ask for it, a list of installed items to compare with later.
+These files can contain file paths, which may include your Windows user name. They are stored in the folders %LocalAppData%\Reclaim and %ProgramData%\Reclaim (named DEV8Cleaner on PCs that used an earlier version) and are protected by Windows file permissions. The undo journal and backups can be opened only by administrators of the PC.
+
+WHEN THE INTERNET IS USED
+- Health check: Reclaim sends three pings to 1.1.1.1, a public address run by Cloudflare, to measure the connection. As with any connection, the receiver can see your IP address. The pings contain no information about you or your PC. Select "Do not check the network" under Details on the Health screen to leave this out of the checks that follow.
+- Updates: when you press "Find new versions", Reclaim starts winget, which is made by Microsoft and contacts its own sources under Microsoft's terms.
+- New versions of Reclaim (not in the Microsoft Store version): when you press "Check for a new version", or each time Reclaim opens if you turned on "Tell me about new versions", Reclaim asks GitHub for its newest release. GitHub can see your IP address and the version of Reclaim, and nothing else about you or your PC. This is off until you turn it on. Reclaim does not download or install the new version by itself.
+- Digital signatures: when Reclaim asks Windows to check the signature of a program, Windows may download a missing certificate.
+- Contact links: the email, Telegram and download links open your own email app or browser. A feedback email is filled in only with the versions of Reclaim and Windows. You can edit it, and nothing is sent unless you send it.
+
+IF YOU WRITE TO US
+The publisher then receives your address and what you wrote, and uses them only to read and answer your message.
+
+SHARING
+The publisher does not sell or share personal information. Apart from the connections listed above, Reclaim contacts no third party.
+
+YOUR CHOICES
+- You can read the stored files at any time in the folders named above, and see your changes in History.
+- Advanced features and the scheduled check are off until you turn them on, and can be turned off in Settings.
+- Uninstalling Reclaim keeps the journal, backups and settings, so that changes can still be undone. Delete the folders named above to remove everything.
+- To have a message you sent us deleted, write to the address above.
+
+CHILDREN
+Reclaim is not directed at children and does not collect data from anyone.
+
+CHANGES
+If this policy changes, the new version is published in the same place with a new date.
